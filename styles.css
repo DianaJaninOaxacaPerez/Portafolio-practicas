@@ -1,0 +1,67 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eaf3ff; /* Azul muy claro */
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+h1{
+  color: #000000; /* Azul más fuerte */
+}
+h2{
+  color: #000000;
+}
+/*Contenedores*/
+.contenedor{
+  background: white;
+  width: 80%;
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+/*Perfil*/
+#perfil img{
+  border-radius: 50%;
+  border: 3px solid #60a5fa; /* Azul claro */
+}
+/*Proyectos*/
+#repos{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 15px;
+  padding: 10px;
+}
+/* Tarjetas de proyectos */
+.tarjeta{
+  background: #f0f6ff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #bfdbfe;
+}
+/*nombre del repositorio */
+.tarjeta h3{
+  color: #000000;
+}
+/*Boton de pagina web*/
+.tarjeta a{
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #60a5fa;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.tarjeta a:hover{
+  background: #3b82f6;
+}
+#followers{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+}
+
